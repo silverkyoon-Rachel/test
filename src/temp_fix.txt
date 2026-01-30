@@ -1,0 +1,1 @@
+line 6713 contains corrupted character: (���년비 94%) instead of (전년비 94%)
